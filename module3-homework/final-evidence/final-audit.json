@@ -1,0 +1,63 @@
+﻿{
+    "project":  "Module 3 HW3 - Storybook",
+    "timestamp":  "2026-12-18T21:32:49.5566033+08:00",
+    "budget_limit_usd":  5,
+    "paid_cloud_execution":  "NOT AUTHORIZED",
+    "checks":  [
+                   {
+                       "name":  "Project directory",
+                       "passed":  true,
+                       "details":  "C:\\Users\\kambar\\OneDrive\\Documents\\production-ai-agents-for-media-generation\\examples\\mediafactory"
+                   },
+                   {
+                       "name":  "Existing automated tests",
+                       "passed":  true,
+                       "details":  "pytest exit code: 0"
+                   },
+                   {
+                       "name":  "Offline Storybook batch",
+                       "passed":  true,
+                       "details":  "Command exit code: 0"
+                   },
+                   {
+                       "name":  "Budget default is ",
+                       "passed":  true,
+                       "details":  "C:\\Users\\kambar\\OneDrive\\Documents\\production-ai-agents-for-media-generation\\examples\\mediafactory\\src\\mediafactory\\config.py"
+                   },
+                   {
+                       "name":  "Budget default is ",
+                       "passed":  true,
+                       "details":  "C:\\Users\\kambar\\OneDrive\\Documents\\production-ai-agents-for-media-generation\\examples\\mediafactory\\src\\mediafactory\\profile\\application.py"
+                   },
+                   {
+                       "name":  "Storybook input records",
+                       "passed":  true,
+                       "details":  "Found 200 data rows"
+                   },
+                   {
+                       "name":  "Dry-run summary exists",
+                       "passed":  false,
+                       "details":  ""
+                   },
+                   {
+                       "name":  "Real Nebius GPU Jobs",
+                       "passed":  false,
+                       "details":  "Not verified; current implementation uses offline/fake provider"
+                   },
+                   {
+                       "name":  "Real model generation and image judging",
+                       "passed":  false,
+                       "details":  "Not verified; no live inference evidence"
+                   },
+                   {
+                       "name":  "All-in cost below ",
+                       "passed":  false,
+                       "details":  "GPU, CPU/RAM, storage, egress, taxes and judge usage need actual rates/usage evidence"
+                   },
+                   {
+                       "name":  "Ten real parallel Jobs",
+                       "passed":  false,
+                       "details":  "A fake/offline batch does not prove cloud concurrency"
+                   }
+               ]
+}

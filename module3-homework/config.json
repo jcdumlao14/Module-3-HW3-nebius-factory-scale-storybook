@@ -1,0 +1,25 @@
+﻿{
+  "orders_csv": "kids_module3.csv",
+  "total_orders": 200,
+  "group_size": 25,
+  "max_concurrent_jobs": 1,
+  "budget_usd": 5.00,
+  "timeout_minutes_per_job": 60,
+  "minimum_acceptance_rate": 0.70,
+  "intentional_interruption": {
+    "enabled": true,
+    "pause_after_completed": 5
+  },
+  "recovery": {
+    "enabled": true,
+    "skip_verified_existing_images": true,
+    "verify_original_fingerprints": true
+  },
+  "pricing": {
+    "spot_usd_per_gpu_hour": null,
+    "judge_input_usd_per_million_tokens": null,
+    "judge_output_usd_per_million_tokens": null
+  },
+  "live_execution": false,
+  "live_picture_reviews": false
+}

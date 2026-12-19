@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+
+# Local backups and offline simulation outputs
+module3-homework/backups/
+module3-homework/dry-run/
+module3-homework/course_code/runs/
+
+# Local credentials and temporary files
+*.pem
+*.key
+secrets/
