@@ -1,0 +1,57 @@
+﻿{
+    "project":  "Module 3 Homework 3 - Factory Scale Challenge",
+    "live_execution":  false,
+    "live_picture_reviews":  false,
+    "simulation_only":  true,
+    "batch_files":  8,
+    "batch_records":  200,
+    "batch_validation":  [
+                             {
+                                 "File":  "batch-01.csv",
+                                 "Records":  25
+                             },
+                             {
+                                 "File":  "batch-02.csv",
+                                 "Records":  25
+                             },
+                             {
+                                 "File":  "batch-03.csv",
+                                 "Records":  25
+                             },
+                             {
+                                 "File":  "batch-04.csv",
+                                 "Records":  25
+                             },
+                             {
+                                 "File":  "batch-05.csv",
+                                 "Records":  25
+                             },
+                             {
+                                 "File":  "batch-06.csv",
+                                 "Records":  25
+                             },
+                             {
+                                 "File":  "batch-07.csv",
+                                 "Records":  25
+                             },
+                             {
+                                 "File":  "batch-08.csv",
+                                 "Records":  25
+                             }
+                         ],
+    "questions":  {
+                      "Q1_elapsed_minutes":  "Not available: no live Nebius run.",
+                      "Q2_peak_simultaneous_jobs":  "Not verified live. Configured maximum concurrency: 1.",
+                      "Q3_actual_total_cost_usd":  "Not available: no live Jobs or paid picture reviews. Dry-run estimate of 0.617531 USD is simulation-only.",
+                      "Q4_pictures_redrawn_after_resume":  "Not established: the simulation had zero items completed before resume, so it does not demonstrate recovery of saved pictures."
+                  },
+    "dry_run_reference":  {
+                              "fake":  true,
+                              "simulated_cost_usd":  0.617531,
+                              "simulated_requested_parallel":  10,
+                              "simulated_peak_parallel":  10,
+                              "simulated_resume_completed_before":  0,
+                              "simulated_resume_regenerated":  0
+                          },
+    "note":  "This report distinguishes offline preparation and simulation from live cloud execution. No live execution or paid review is claimed."
+}
