@@ -63,6 +63,7 @@ Eight sequential H100 SXM Spot Jobs processed the 200 orders in batches of 25.
   </tbody>
 </table>
 
+
 <h2>Representative Illustration Results</h2>
 
 <p>
@@ -78,8 +79,8 @@ Eight sequential H100 SXM Spot Jobs processed the 200 orders in batches of 25.
         <strong>Batch 03 — Order k51</strong>
         <br><br>
         <img
-          src="module3-homework/illustration-samples/batch-03.png"
-          alt="Representative illustration generated in batch 03 for order k51"
+          src="https://raw.githubusercontent.com/jcdumlao14/Module-3-HW3-nebius-factory-scale-storybook/main/illustration%20results/batch-03.png"
+          alt="Representative illustration from Batch 03, Order k51"
           width="100%"
         />
       </td>
@@ -87,8 +88,8 @@ Eight sequential H100 SXM Spot Jobs processed the 200 orders in batches of 25.
         <strong>Batch 04 — Order k100</strong>
         <br><br>
         <img
-          src="module3-homework/illustration-samples/batch-04.png"
-          alt="Representative illustration generated in batch 04 for order k100"
+          src="https://raw.githubusercontent.com/jcdumlao14/Module-3-HW3-nebius-factory-scale-storybook/main/illustration%20results/batch-04.png"
+          alt="Representative illustration from Batch 04, Order k100"
           width="100%"
         />
       </td>
@@ -97,8 +98,10 @@ Eight sequential H100 SXM Spot Jobs processed the 200 orders in batches of 25.
 </div>
 
 <p align="center">
-  <em>Representative illustration outputs from two of the eight
-  successfully completed H100 Spot batches.</em>
+  <em>
+    Representative illustration outputs from two of the eight
+    successfully completed H100 Spot batches.
+  </em>
 </p>
 
 ### Execution Metrics
