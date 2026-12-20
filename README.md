@@ -63,6 +63,44 @@ Eight sequential H100 SXM Spot Jobs processed the 200 orders in batches of 25.
   </tbody>
 </table>
 
+<h2>Representative Illustration Results</h2>
+
+<p>
+  The following images are representative outputs from the
+  Module 3 Factory Scale Challenge. Each image was selected
+  from a different completed batch.
+</p>
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="50%">
+        <strong>Batch 03 — Order k51</strong>
+        <br><br>
+        <img
+          src="module3-homework/illustration-samples/batch-03.png"
+          alt="Representative illustration generated in batch 03 for order k51"
+          width="100%"
+        />
+      </td>
+      <td align="center" width="50%">
+        <strong>Batch 04 — Order k100</strong>
+        <br><br>
+        <img
+          src="module3-homework/illustration-samples/batch-04.png"
+          alt="Representative illustration generated in batch 04 for order k100"
+          width="100%"
+        />
+      </td>
+    </tr>
+  </table>
+</div>
+
+<p align="center">
+  <em>Representative illustration outputs from two of the eight
+  successfully completed H100 Spot batches.</em>
+</p>
+
 ### Execution Metrics
 
 <table>
