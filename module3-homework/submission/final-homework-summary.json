@@ -1,0 +1,38 @@
+﻿{
+    "project":  "Module 3 - Factory Scale Challenge",
+    "status":  "PARTIAL_COMPLETION",
+    "records":  200,
+    "completed_records":  200,
+    "outcome":  "200 distinct illustration events completed across 8 successful sequential H100 Spot jobs. Live interruption and recovery, no-redraw fingerprint comparison, and paid picture reviews were not verified.",
+    "job_ids":  [
+                    "aijob-e00pb19ky4dwydmf8z",
+                    "aijob-e00mk19bhvm8nq47m2",
+                    "aijob-e00tf1xmv07nbms1xc",
+                    "aijob-e00x5fhdq0n7jfsknv",
+                    "aijob-e00f4j54b0w52dtx63",
+                    "aijob-e00ndx217kfpvrfjay",
+                    "aijob-e00gqf0y515h9jbrc4",
+                    "aijob-e00jtnajfvzzjs5xn3"
+                ],
+    "peak_parallel_jobs":  1,
+    "actual_wall_min":  104.315621,
+    "summed_job_runtime_seconds":  1571.536,
+    "estimated_cost_usd":  0.35,
+    "cost_basis":  "1571.536 seconds at quoted US.81/hour; estimate only, not invoice or all-inclusive project cost.",
+    "accepted_illustrations":  null,
+    "reviewed_illustrations":  0,
+    "completed_before_interruption":  [
+
+                                      ],
+    "generated_on_resume":  [
+
+                            ],
+    "regenerated_count":  null,
+    "requirements":  {
+                         "live_batch_generation":  "VERIFIED",
+                         "live_interruption_and_resume":  "NOT_DEMONSTRATED",
+                         "no_redraw_fingerprint_proof":  "NOT_VERIFIED",
+                         "paid_picture_reviews":  "NOT_VERIFIED",
+                         "actual_total_provider_billing":  "NOT_VERIFIED"
+                     }
+}

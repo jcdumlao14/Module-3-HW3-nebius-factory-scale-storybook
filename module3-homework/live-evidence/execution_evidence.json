@@ -1,0 +1,242 @@
+{
+  "project_id": "project-e00h0kf3pr003szk4n7ndp",
+  "run_id": "hw3-pilot-20261220",
+  "verified_at_local": "2026-12-20T07:03:13.124547+08:00",
+  "total_orders": 200,
+  "completed_batches": 8,
+  "all_jobs_successful": true,
+  "jobs": [
+    {
+      "batch": "batch-01",
+      "orders": "k01-k25",
+      "job_id": "aijob-e00pb19ky4dwydmf8z",
+      "job_name": "hw3-pilot-20261220-batch-01",
+      "state": "COMPLETED",
+      "exit_code": "0",
+      "started_at": "2026-12-19T21:20:17.644495911Z",
+      "finished_at": "2026-12-19T21:23:34.918313321Z",
+      "elapsed_seconds": 197.273818,
+      "region": "eu-north1",
+      "platform": "gpu-h100-sxm",
+      "preset": "1gpu-16vcpu-200gb",
+      "preemptible": true,
+      "image": "docker.io/mnrozhkov/santa-worker:v0.1.0",
+      "volume": [
+        {
+          "source": "storagebucket-e00498065247917189317",
+          "container_path": "/data",
+          "mode": "READ_WRITE"
+        }
+      ],
+      "raw_status": {
+        "state": "COMPLETED",
+        "started_at": "2026-12-19T21:20:17.644495911Z",
+        "finished_at": "2026-12-19T21:23:34.918313321Z",
+        "exit_code": "0"
+      }
+    },
+    {
+      "batch": "batch-02",
+      "orders": "k26-k50",
+      "job_id": "aijob-e00mk19bhvm8nq47m2",
+      "job_name": "hw3-pilot-20261220-batch-02",
+      "state": "COMPLETED",
+      "exit_code": "0",
+      "started_at": "2026-12-19T22:14:09.982978425Z",
+      "finished_at": "2026-12-19T22:17:25.330588754Z",
+      "elapsed_seconds": 195.34761,
+      "region": "eu-north1",
+      "platform": "gpu-h100-sxm",
+      "preset": "1gpu-16vcpu-200gb",
+      "preemptible": true,
+      "image": "docker.io/mnrozhkov/santa-worker:v0.1.0",
+      "volume": [
+        {
+          "source": "storagebucket-e00498065247917189317",
+          "container_path": "/data",
+          "mode": "READ_WRITE"
+        }
+      ],
+      "raw_status": {
+        "state": "COMPLETED",
+        "started_at": "2026-12-19T22:14:09.982978425Z",
+        "finished_at": "2026-12-19T22:17:25.330588754Z",
+        "exit_code": "0"
+      }
+    },
+    {
+      "batch": "batch-03",
+      "orders": "k51-k75",
+      "job_id": "aijob-e00tf1xmv07nbms1xc",
+      "job_name": "hw3-pilot-20261220-batch-03",
+      "state": "COMPLETED",
+      "exit_code": "0",
+      "started_at": "2026-12-19T22:22:25.590016696Z",
+      "finished_at": "2026-12-19T22:25:42.592240633Z",
+      "elapsed_seconds": 197.002224,
+      "region": "eu-north1",
+      "platform": "gpu-h100-sxm",
+      "preset": "1gpu-16vcpu-200gb",
+      "preemptible": true,
+      "image": "docker.io/mnrozhkov/santa-worker:v0.1.0",
+      "volume": [
+        {
+          "source": "storagebucket-e00498065247917189317",
+          "container_path": "/data",
+          "mode": "READ_WRITE"
+        }
+      ],
+      "raw_status": {
+        "state": "COMPLETED",
+        "started_at": "2026-12-19T22:22:25.590016696Z",
+        "finished_at": "2026-12-19T22:25:42.592240633Z",
+        "exit_code": "0"
+      }
+    },
+    {
+      "batch": "batch-04",
+      "orders": "k76-k100",
+      "job_id": "aijob-e00x5fhdq0n7jfsknv",
+      "job_name": "hw3-pilot-20261220-batch-04",
+      "state": "COMPLETED",
+      "exit_code": "0",
+      "started_at": "2026-12-19T22:29:27.635232692Z",
+      "finished_at": "2026-12-19T22:32:42.802419860Z",
+      "elapsed_seconds": 195.167187,
+      "region": "eu-north1",
+      "platform": "gpu-h100-sxm",
+      "preset": "1gpu-16vcpu-200gb",
+      "preemptible": true,
+      "image": "docker.io/mnrozhkov/santa-worker:v0.1.0",
+      "volume": [
+        {
+          "source": "storagebucket-e00498065247917189317",
+          "container_path": "/data",
+          "mode": "READ_WRITE"
+        }
+      ],
+      "raw_status": {
+        "state": "COMPLETED",
+        "started_at": "2026-12-19T22:29:27.635232692Z",
+        "finished_at": "2026-12-19T22:32:42.802419860Z",
+        "exit_code": "0"
+      }
+    },
+    {
+      "batch": "batch-05",
+      "orders": "k101-k125",
+      "job_id": "aijob-e00f4j54b0w52dtx63",
+      "job_name": "hw3-pilot-20261220-batch-05",
+      "state": "COMPLETED",
+      "exit_code": "0",
+      "started_at": "2026-12-19T22:36:31.356336540Z",
+      "finished_at": "2026-12-19T22:39:49.795547859Z",
+      "elapsed_seconds": 198.439211,
+      "region": "eu-north1",
+      "platform": "gpu-h100-sxm",
+      "preset": "1gpu-16vcpu-200gb",
+      "preemptible": true,
+      "image": "docker.io/mnrozhkov/santa-worker:v0.1.0",
+      "volume": [
+        {
+          "source": "storagebucket-e00498065247917189317",
+          "container_path": "/data",
+          "mode": "READ_WRITE"
+        }
+      ],
+      "raw_status": {
+        "state": "COMPLETED",
+        "started_at": "2026-12-19T22:36:31.356336540Z",
+        "finished_at": "2026-12-19T22:39:49.795547859Z",
+        "exit_code": "0"
+      }
+    },
+    {
+      "batch": "batch-06",
+      "orders": "k126-k150",
+      "job_id": "aijob-e00ndx217kfpvrfjay",
+      "job_name": "hw3-pilot-20261220-batch-06",
+      "state": "COMPLETED",
+      "exit_code": "0",
+      "started_at": "2026-12-19T22:43:29.349030858Z",
+      "finished_at": "2026-12-19T22:46:46.483346296Z",
+      "elapsed_seconds": 197.134316,
+      "region": "eu-north1",
+      "platform": "gpu-h100-sxm",
+      "preset": "1gpu-16vcpu-200gb",
+      "preemptible": true,
+      "image": "docker.io/mnrozhkov/santa-worker:v0.1.0",
+      "volume": [
+        {
+          "source": "storagebucket-e00498065247917189317",
+          "container_path": "/data",
+          "mode": "READ_WRITE"
+        }
+      ],
+      "raw_status": {
+        "state": "COMPLETED",
+        "started_at": "2026-12-19T22:43:29.349030858Z",
+        "finished_at": "2026-12-19T22:46:46.483346296Z",
+        "exit_code": "0"
+      }
+    },
+    {
+      "batch": "batch-07",
+      "orders": "k151-k175",
+      "job_id": "aijob-e00gqf0y515h9jbrc4",
+      "job_name": "hw3-pilot-20261220-batch-07",
+      "state": "COMPLETED",
+      "exit_code": "0",
+      "started_at": "2026-12-19T22:50:41.014357766Z",
+      "finished_at": "2026-12-19T22:53:55.470869780Z",
+      "elapsed_seconds": 194.456512,
+      "region": "eu-north1",
+      "platform": "gpu-h100-sxm",
+      "preset": "1gpu-16vcpu-200gb",
+      "preemptible": true,
+      "image": "docker.io/mnrozhkov/santa-worker:v0.1.0",
+      "volume": [
+        {
+          "source": "storagebucket-e00498065247917189317",
+          "container_path": "/data",
+          "mode": "READ_WRITE"
+        }
+      ],
+      "raw_status": {
+        "state": "COMPLETED",
+        "started_at": "2026-12-19T22:50:41.014357766Z",
+        "finished_at": "2026-12-19T22:53:55.470869780Z",
+        "exit_code": "0"
+      }
+    },
+    {
+      "batch": "batch-08",
+      "orders": "k176-k200",
+      "job_id": "aijob-e00jtnajfvzzjs5xn3",
+      "job_name": "hw3-pilot-20261220-batch-08",
+      "state": "COMPLETED",
+      "exit_code": "0",
+      "started_at": "2026-12-19T22:57:47.498650962Z",
+      "finished_at": "2026-12-19T23:01:04.213883072Z",
+      "elapsed_seconds": 196.715233,
+      "region": "eu-north1",
+      "platform": "gpu-h100-sxm",
+      "preset": "1gpu-16vcpu-200gb",
+      "preemptible": true,
+      "image": "docker.io/mnrozhkov/santa-worker:v0.1.0",
+      "volume": [
+        {
+          "source": "storagebucket-e00498065247917189317",
+          "container_path": "/data",
+          "mode": "READ_WRITE"
+        }
+      ],
+      "raw_status": {
+        "state": "COMPLETED",
+        "started_at": "2026-12-19T22:57:47.498650962Z",
+        "finished_at": "2026-12-19T23:01:04.213883072Z",
+        "exit_code": "0"
+      }
+    }
+  ]
+}

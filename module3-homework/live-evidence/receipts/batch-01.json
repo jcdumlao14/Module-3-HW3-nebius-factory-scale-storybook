@@ -1,0 +1,29 @@
+{
+  "batch": "batch-01",
+  "orders": "k01-k25",
+  "job_id": "aijob-e00pb19ky4dwydmf8z",
+  "job_name": "hw3-pilot-20261220-batch-01",
+  "state": "COMPLETED",
+  "exit_code": "0",
+  "started_at": "2026-12-19T21:20:17.644495911Z",
+  "finished_at": "2026-12-19T21:23:34.918313321Z",
+  "elapsed_seconds": 197.273818,
+  "region": "eu-north1",
+  "platform": "gpu-h100-sxm",
+  "preset": "1gpu-16vcpu-200gb",
+  "preemptible": true,
+  "image": "docker.io/mnrozhkov/santa-worker:v0.1.0",
+  "volume": [
+    {
+      "source": "storagebucket-e00498065247917189317",
+      "container_path": "/data",
+      "mode": "READ_WRITE"
+    }
+  ],
+  "raw_status": {
+    "state": "COMPLETED",
+    "started_at": "2026-12-19T21:20:17.644495911Z",
+    "finished_at": "2026-12-19T21:23:34.918313321Z",
+    "exit_code": "0"
+  }
+}

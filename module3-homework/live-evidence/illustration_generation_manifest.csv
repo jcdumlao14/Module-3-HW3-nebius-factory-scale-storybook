@@ -1,0 +1,9 @@
+﻿batch,expected,logged,unique_logged,missing_ids,unexpected_ids,duplicate_ids,finished_marker,error_indicators,verified_against_log
+batch-01,25,25,25,,,,True,0,True
+batch-02,25,25,25,,,,True,0,True
+batch-03,25,25,25,,,,True,0,True
+batch-04,25,25,25,,,,True,0,True
+batch-05,25,25,25,,,,True,0,True
+batch-06,25,25,25,,,,True,0,True
+batch-07,25,25,25,,,,True,0,True
+batch-08,25,25,25,,,,True,0,True
