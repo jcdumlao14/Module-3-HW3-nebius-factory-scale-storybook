@@ -365,8 +365,6 @@ The full Factory Scale Challenge remains partially completed pending:
 
 ---
 
----
-
 ## 🎄 Christmas Video Showcase
 
 In addition to the Factory Scale Challenge, here are two Christmas video projects created using AI media-generation tools.
