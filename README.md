@@ -365,6 +365,23 @@ The full Factory Scale Challenge remains partially completed pending:
 
 ---
 
+---
+
+## 🎄 Christmas Video Showcase
+
+In addition to the Factory Scale Challenge, here are two Christmas video projects created using AI media-generation tools.
+
+### 🎶 1. Christmas Caroling with Music
+
+[▶ Watch Christmas Caroling with Music](christmas-video-audio/christmas-caroling-with-music.mp4)
+
+### 🕯️ 2. Simbang Gabi with Music
+
+[▶ Watch Simbang Gabi with Music](christmas-video-audio/simbang-gabi-with-music.mp4)
+
+---
+
+
 <div align="left">
 
 **Module 3 — Factory Scale Challenge**
