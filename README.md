@@ -363,8 +363,6 @@ The full Factory Scale Challenge remains partially completed pending:
 3. Picture-review evaluation.
 4. Actual attributable provider-cost reconciliation.
 
----
-
 ## 🎄 Christmas Video Showcase
 
 In addition to the Factory Scale Challenge, here are two Christmas video projects created using AI media-generation tools.
@@ -377,7 +375,15 @@ In addition to the Factory Scale Challenge, here are two Christmas video project
 
 [▶ Watch Simbang Gabi with Music](https://storage.eu-north1.nebius.cloud/production-ai-agents-media-jcd-2026/christmas-video-audio/simbang-gabi-with-music.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=NAKI3C3XO2H41DTQDKUC%2F20261221%2Feu-north1%2Fs3%2Faws4_request&X-Amz-Date=20261221T084153Z&X-Amz-Expires=3600&X-Amz-Signature=f7c3f167efa856f493167cac058a41094385bf77f3019f6628ac116b7aeeda17&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject)
 
----
+## Acknowledgment
+
+Songs MP3
+
+Silent Night (choral).ogg 
+https://commons.wikimedia.org/wiki/File:Silent_Night_(choral).ogg
+
+Ang Pasko ay Sumapit -MP3
+https://audio.com/nyl-anuj/audio/ang-pasko-ay-sumapit
 
 
 <div align="left">
